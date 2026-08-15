@@ -1,0 +1,296 @@
+@font-face{
+    font-family: 'Amerigo-BT';
+    src: url('assets/fonts/Amerigo-BT.ttf') format('truetype');
+    src: url('assets/fonts/MYRIADPRO-REGULAR.OTF') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Amerigo-BT';
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f8f8f8;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 4px solid #FFCF01;
+}
+
+.header-top {
+    background-color: #ffffff;
+    color: #ffffff;
+    padding: 1rem 0;
+}
+
+.header-flex {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.logo-block {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-img {
+    width: 120px;
+    height: auto;
+    display: block;
+    background-color: transparent;
+}
+
+.logo-text h1 {
+    font-family: 'Amerigo-BT';
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #48176D;
+}
+
+.logo-text .tagline {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: #FFCF01;
+    margin-top: 0.15rem;
+}
+
+.banner-wrapper {
+    background-color: #ffffff;
+    padding: 1.5rem 0;
+}
+
+.header-banner {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.site-main {
+    padding: 2.5rem 0;
+}
+
+.site-main h2 {
+    font-family: 'MYRIADPRO-REGULAR';
+    font-size: 1.8rem;
+    color: #48176D;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid #FFCF01;
+    display: inline-block;
+}
+
+.site-main p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+.course-overview {
+    margin-bottom: 2.5rem;
+}
+
+.module-objectives {
+    margin-bottom: 2.5rem;
+}
+
+.module-objectives ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.module-objectives li {
+    position: relative;
+    padding-left: 1.8rem;
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+}
+
+.module-objectives li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: #FFCF01;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.quick-info {
+    margin-bottom: 1rem;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.info-card {
+    background-color: #ffffff;
+    border-left: 5px solid #48176D;
+    padding: 1.25rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.info-card h3 {
+    color: #48176D;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.info-card p {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+    color: #555555;
+}
+
+.info-card a {
+    color: #48176D;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+.info-card a:hover,
+.info-card a:focus {
+    border-bottom-color: #FFCF01;
+    color: #2a0d42;
+}
+
+.site-footer {
+    background-color: #48176D;
+    color: #ffffff;
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+    border-top: 4px solid #FFCF01;
+}
+
+.footer-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer-left {
+    flex: 1 1 300px;
+}
+
+.copyright {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.legal {
+    font-size: 0.8rem;
+    color: #d1c4e9;
+}
+
+.footer-right {
+    flex: 0 0 auto;
+}
+
+.motto {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #FFCF01;
+}
+
+.motto-divider {
+    color: #ffffff;
+    font-size: 0.7rem;
+}
+@media (max-width: 768px) {
+    .logo-text h1 {
+        font-size: 1.1rem;
+    }
+
+    .logo-text .tagline {
+        font-size: 0.85rem;
+    }
+
+    .logo-img {
+        width: 55px;
+    }
+
+    .site-main h2 {
+        font-size: 1.5rem;
+    }
+
+    .footer-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .motto {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1rem;
+    }
+
+    .logo-block {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+
+    .header-flex {
+        justify-content: center;
+    }
+
+    .banner-wrapper {
+        padding: 1rem 0;
+    }
+
+    .site-main {
+        padding: 1.5rem 0;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
